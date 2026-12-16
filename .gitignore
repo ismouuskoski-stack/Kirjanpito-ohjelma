@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+# Kirjanpitotietoja ei koskaan repoon
+*.sqlite
+*.sqlite-*
+*.db
+*.xlsx
+*.csv
+*.pdf
+*.json
+!testit/aineisto/*.json
+.DS_Store
